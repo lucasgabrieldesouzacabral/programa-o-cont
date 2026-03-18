@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith"
+    },
+    {
+      "id": "3",
+      "name": "Lucas Gabriel"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "Post",
+      "body": "Conteúdo do Post 1",
+      "userId": 1
+    },
+    {
+      "id": "2",
+      "title": "Post",
+      "body": "Conteúdo do Post 2",
+      "userId": 1
+    },
+    {
+      "id": "3",
+      "title": "Post",
+      "body": "Conteúdo do Post 3",
+      "userId": 2
+    },
+    {
+      "id": "3",
+      "title": "carta de lucas",
+      "body": "sla oq colocar",
+      "userId": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
